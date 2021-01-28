@@ -35,3 +35,27 @@
 - Chat/Draw feature
 
 </details>
+
+---
+
+### Tech Stack
+
+**Database**
+- PSQL vs NOSQL
+
+**Client & Server**
+- React
+- Redux
+- React-Quill (toolbar module)
+- Socket.io
+- Express
+
+**Parse**
+- showdownjs vs markdown-it
+
+**Sandbox**
+- Docker
+- Terminal Emulator
+
+**Deployment**
+- Heroku vs. Firebase (db dependent)
