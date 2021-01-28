@@ -46,7 +46,7 @@
 **Client & Server**
 - React
 - Redux
-- React-Quill (toolbar module)
+- React-Quill (editor / toolbar module)
 - Socket.io
 - Express
 
