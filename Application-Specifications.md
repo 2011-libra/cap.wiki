@@ -59,3 +59,10 @@
 
 **Deployment**
 - Heroku vs. Firebase (db dependent)
+
+---
+
+### Group Standards
+**Git / GitHub**
+- `git commit -m 'T1-FE (Spec Title): ....'`
+
