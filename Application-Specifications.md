@@ -20,6 +20,7 @@
 <details>
 
 - Each Guest will have a unique session key, that they can share with collaborators
+- Collaborators can simultaneously edit
 - Application can handle multiple sessions without collision
 - Guest can upload the markdown and continue where they left off
 
@@ -31,5 +32,6 @@
 
 - Code Snippet Sandbox to run complex code
 - Code Snippet Sandbox to run different languages
+- Chat/Draw feature
 
 </details>
